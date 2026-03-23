@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>生日快乐，我的小糕蛋</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="stars"></div>
+    <div id="stars2"></div>
+    <div id="stars3"></div>
+    <audio
+        id="bgMusic"
+        preload="auto"
+        loop
+        playsinline
+        src="https://music.163.com/song/media/outer/url?id=420401511.mp3">
+    </audio>
+    <button class="music-toggle hidden" id="musicToggle" type="button" aria-label="切换背景音乐">
+        <span class="music-icon">♫</span>
+        <span class="music-text" id="musicStatus">BGM: 余佳运 - 和你</span>
+    </button>
+    
+    <div class="container" id="container">
+        <div class="click-me" id="clickMe">
+            <div class="heart-btn">❤️ 点击开启惊喜 ❤️</div>
+        </div>
+        
+        <div class="content hidden" id="content">
+            <div class="photo-frame">
+                <!-- 这里引用你提供的女朋友的照片 -->
+                <img src="girl_friend_picture.jpg" alt="My Beautiful Girl">
+            </div>
+            <h1 class="title">生日快乐，我的小糕蛋！</h1>
+            <div class="message-container">
+                <p id="typewriter"></p>
+            </div>
+            <p class="music-credit">背景音乐：余佳运《和你》</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
